@@ -18,7 +18,7 @@ Recursively crawl XML files content (utf8) from directory and store it in Postgr
     &lt;author&gt;Author name 2&lt;/author&gt;
     &lt;name&gt;Book name 2&lt;/name&gt;
 &lt;/book&gt;
-&lt;book&gt;<br />    .....
+&lt;book&gt;<br />    ......
 &lt;/book&gt;</code>
 </pre>
 
